@@ -13,10 +13,10 @@
 [![Mail Badge](https://img.shields.io/badge/-insomniohere@gmail.com-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:insomniohere@gmail.com)](mailto:insomniohere@gmail.com)
 
 - 🥽 Anderson, nice to meet you. 
-- 🥽 Computer Science Undergraduate Student. & Open Source Enthusiast.
 - 🥽 Currently studying Shenzen, China.
+- 🥽 Computer Science Undergraduate Student. & Open Source Enthusiast.
 - 🥽 Ask me about Python, Adobe Systems, and my projects on here soon.
-- 🥽 Passionate about language acquisition, delving into chess theory, longboarding, different music & art genres, and researching new developments in technology and programming.
+- 🥽 Passionate about language acquisition, chess theory, longboarding, different music & art genres, and technology research.
 
 ---
 
