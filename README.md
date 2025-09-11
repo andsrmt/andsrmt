@@ -15,7 +15,7 @@
 - 🥽 Anderson, nice to meet you. 
 - 🥽 Currently studying Shenzen, China.
 - 🥽 Computer Science Undergraduate Student. & Open Source Enthusiast.
-- 🥽 Ask me about Python, Adobe Systems, and my projects on here soon.
+- 🥽 Ask me about Python, Adobe Systems, and my projects on here soon aswell.
 - 🥽 Passionate about language acquisition, chess theory, longboarding, different music & art genres, and technology research.
 
 ---
