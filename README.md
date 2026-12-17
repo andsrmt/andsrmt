@@ -9,9 +9,6 @@
 
 ## &nbsp;Hello, Hola, Hallo, Ciao, Привет, 你好, 안녕하세요, こんにちは.
 
-[![GitHub]
-[![Mail Badge]
-
 - 🥽 Currently studying @ Shenzen, China.
 - 🥽 Computer Science & Engenieering Undergraduate Student. & Open Source Enthusiast.
 
