@@ -12,11 +12,8 @@
 [![GitHub](https://img.shields.io/badge/GitHub-insomniohere-181717?style=flat&logo=github)](https://github.com/insomniohere)
 [![Mail Badge](https://img.shields.io/badge/-insomniohere@gmail.com-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:insomniohere@gmail.com)](mailto:insomniohere@gmail.com)
 
-- 🥽 Anderson, nice to meet you. 
-- 🥽 Currently studying Shenzen, China.
-- 🥽 Computer Science Undergraduate Student. & Open Source Enthusiast.
-- 🥽 Ask me about Python, Adobe Systems, and my projects on here soon aswell.
-- 🥽 Passionate about language acquisition, chess theory, longboarding, different music & art genres, and technology research.
+- 🥽 Currently studying @ Shenzen, China.
+- 🥽 Computer Science & Engenieering Undergraduate Student. & Open Source Enthusiast.
 
 ---
 
